@@ -160,11 +160,13 @@ header .logo {
 }
 .site-nav a,
 .site-nav button,
+.menu-button,
 header nav a,
 header nav button {
 	padding: 0.25rem;
 	background: none;
 	border: 0;
+	color: inherit;
 	text-decoration: none;
 }
 .site-nav a[aria-current="page"],
@@ -175,6 +177,7 @@ header nav a[aria-current="page"] {
 }
 .site-nav a:hover,
 .site-nav button:hover,
+.menu-button:hover,
 header nav a:hover,
 header nav button:hover {
 	color: var(--accent);
@@ -553,7 +556,6 @@ footer .socials {
 .lyric-lines {
 	display: flex;
 	flex-direction: column;
-	align-items: center;
 	gap: 1rem;
 	margin-top: 2rem;
 	font-size: 1.125rem;
@@ -680,7 +682,7 @@ rt {
 	.footer-inner {
 		flex-direction: column;
 	}
-	.prose,
+	.prose:not(.lyric-lines),
 	.article-body {
 		text-align: left;
 	}
